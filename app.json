@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Shiftbook",
+    "slug": "kiran-shift-booking",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true },
+    "android": { "package": "org.example.kiranshiftbooking" },
+    "web": { "bundler": "metro", "name": "Shiftbook" }
+  }
+}
